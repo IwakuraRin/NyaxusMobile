@@ -1,0 +1,10 @@
+{
+  "name": "nyaxus-mobile",
+  "private": true,
+  "scripts": {
+    "build:android": "./gradlew :app:assembleDebug",
+    "test:android": "./gradlew :app:testDebugUnitTest && cd native && go test ./...",
+    "check": "pnpm build:android && pnpm test:android && python3 tools/verify-debug-isolation.py"
+  },
+  "license": "MIT"
+}
